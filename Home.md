@@ -30,3 +30,7 @@ pip install django-cors-headers
 
 ### Run server
 `python manage.py runserver 0.0.0.0:8080`
+
+APIs can be accessed at 
+`http://localhost:8080/api/v1/projects/`![API screen](https://www.icloud.com/iclouddrive/0e9qhJ3MeGmK7Tli8SP6ycJaw#Screenshot_2018-12-10_at_1.52.10_AM.png)
+[](https://www.icloud.com/iclouddrive/0e9qhJ3MeGmK7Tli8SP6ycJaw#Screenshot_2018-12-10_at_1.52.10_AM.png)
