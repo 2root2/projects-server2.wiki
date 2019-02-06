@@ -33,4 +33,3 @@ pip install django-cors-headers
 
 APIs can be accessed at 
 `http://localhost:8080/api/v1/projects/`
-<br> [API screen](https://www.icloud.com/iclouddrive/0e9qhJ3MeGmK7Tli8SP6ycJaw#Screenshot_2018-12-10_at_1.52.10_AM.png)
